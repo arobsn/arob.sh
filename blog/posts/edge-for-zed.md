@@ -14,6 +14,6 @@ Well, [now we have one](https://github.com/arobsn/edge-zed).
 
 The theme comes with all the original variants plus Material and Blur, which I borrowed from the [Everforest Zed extension](https://github.com/albertsko/zed-everforest).
 
-Edge is available in Zed's extension registry. Open the extensions page (`zed: extensions`), search for **Edge**, and install it. Then pick a variant with `theme selector: toggle`. **Dark Material** is my favorite.
+Edge is available in Zed's extension registry. Open the extensions page (`zed: extensions`), search for **Edge Theme**, and install it. Then pick a variant with `theme selector: toggle`. **Dark Material** is my favorite.
 
 As usual, it's open source and under the MIT license. If something looks out of place, PRs and issues are welcome. ;)

@@ -27,16 +27,5 @@ const older = computed(() => posts[index.value + 1]);
     </header>
 
     <Content class="prose" />
-
-    <nav v-if="post" class="post-nav">
-      <a v-if="older" class="post-nav-link" :href="older.url">
-        <span class="muted">← older</span>
-        <span>{{ older.title }}</span>
-      </a>
-      <a v-if="newer" class="post-nav-link next" :href="newer.url">
-        <span class="muted">newer →</span>
-        <span>{{ newer.title }}</span>
-      </a>
-    </nav>
   </article>
 </template>
