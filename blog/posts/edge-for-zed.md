@@ -6,14 +6,12 @@ description: A port of the Edge color scheme to the Zed editor
 
 ![Zed editor using the Edge Dark Material theme.](/images/edge-for-zed/edge-zed-screenshot.png)
 
-I love [Zed](https://zed.dev), truly. But I still use [Neovim](https://neovim.io) sometimes, especially when I'm traveling and need to work on my dev box back home. Zed does have remote editing, and it works great until you're in another country and latency kicks in: LSP messages take so long to arrive that it becomes unusable.
+I love [Zed](https://zed.dev), truly. But I still use [Neovim](https://neovim.io) when I'm traveling, because Zed's remote editing gets unusable once there's enough latency between me and my dev box back home.
 
-Neovim has a lot of cool stuff, and one of my favorites is the [Edge](https://github.com/sainnhe/edge) color scheme: vivid colors, soft contrast, easy on the eyes. So I was surprised there wasn't a port for Zed.
+One of my favorite things about Neovim is the [Edge](https://github.com/sainnhe/edge) color scheme. I couldn't find a port for Zed, so I [made one](https://github.com/arobsn/edge-zed).
 
-Well, [now we have one](https://github.com/arobsn/edge-zed).
+It has the original Dark, Aura, Neon, and Light variants, each in three UI styles. Classic gives the title bar, tab bar, and status bar a different shade from the editor, Material uses one background color everywhere, and Blur makes the window translucent. The Material and Blur styles follow the [Everforest Zed extension](https://github.com/albertsko/zed-everforest).
 
-The theme comes with all the original variants plus Material and Blur, which I borrowed from the [Everforest Zed extension](https://github.com/albertsko/zed-everforest).
-
-Edge is available in Zed's extension registry. Open the extensions page (`zed: extensions`), search for **Edge Theme**, and install it. Then pick a variant with `theme selector: toggle`. **Dark Material** is my favorite.
+Edge is available in Zed's extension registry. Open the extensions page (`zed: extensions`), search for **Edge Theme**, and install it. Then pick a variant with `theme selector: toggle`. **Dark Material**, the one in the screenshot, is my favorite.
 
 As usual, it's open source and under the MIT license. If something looks out of place, PRs and issues are welcome. ;)
